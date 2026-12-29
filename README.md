@@ -22,7 +22,7 @@ HTML5 • CSS3 • JavaScript • Inline SVG Icons
 - Healthcare Data Analysis — Python, Pandas
 
 ## 🏆 Achievements
-- 12th Rank — Statistella, B.A.S.H 8.0, IIT BHU 2026
+- 10th Rank — Statistella, B.A.S.H 8.0, IIT BHU 2026
 - 7th Place — Hack N Tech, IIT Patna 2025
 - 13th Rank — Statistella, IIT BHU 2025
 
